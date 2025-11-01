@@ -1,100 +1,36 @@
-# 지원자가 과제에 대해 직접 작성하는 내용입니다.
+This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
 
-## 🛠 기술 스택
+## Getting Started
 
-> 프로젝트에서 사용한 기술들을 아래 표에 작성해주세요.
+First, run the development server:
 
-| 구분           | 선택한 기술 | 버전 | 선택 이유 |
-|--------------| ----------- | ---- | --------- |
-| **프레임워크**    |             |      |           |
-| **상태 관리**    |             |      |           |
-| **스타일링**     |             |      |           |
-| **빌드 도구**    |             |      |           |
-| **코드 품질 관리** |             |      |           |
+```bash
+npm run dev
+# or
+yarn dev
+# or
+pnpm dev
+# or
+bun dev
+```
 
----
+Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
 
-## 📋 구현 완료 기능
+You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
 
-> 아래 체크박스를 통해 구현 완료한 기능들을 표시해주세요.
-> 
-> (요구사항을 모두 구현하는 것이 평가 기준은 아니며, 필수 요구사항을 모두 구현하지 못해도 추가 요구사항을 구현할 수 있습니다.)
+This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
 
-### ✅ 필수 요구사항
+## Learn More
 
-- [ ] 기본 페이지 및 레이아웃 구성
-- [ ] 공통 > 모달
-- [ ] 공통 > 페이지네이션
-- [ ] 홈 페이지 > 기본
-- [ ] 서비스 게시판 > 기본
-- [ ] 서비스 게시판 > 게시글 더보기 액션
-- [ ] 서비스 게시판 > 게시글 UI 타입 변경
-- [ ] 서비스 게시판 > 게시글 상세
-- [ ] 서비스 게시판 > 게시글 등록 및 수정
+To learn more about Next.js, take a look at the following resources:
 
-### 🎯 추가 요구사항
+- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
+- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
 
-- [ ] 게시글 작성 중, 페이지 이동
-- [ ] 도커 설정
-- [ ] Module Federation 적용
+You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
 
----
+## Deploy on Vercel
 
-## 💡 주요 구현 내용
+The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
 
-> 각 페이지별로 구현한 기능과 기술적 고려사항을 설명해주세요.
-
-### 1. 기본 페이지 및 레이아웃
-
-### 2. 공통 컴포넌트
-
-- **모달**:
-- **페이지네이션**:
-
-### 3. 서비스 게시판
-
-- **게시글 목록**:
-- **게시글 상세**:
-- **게시글 등록/수정**:
-
-### 4. 추가 요구사항
-
----
-
-## ⚠️ 개발 과정에서 겪은 이슈와 해결 방법
-
-> 개발 중 발생한 문제들과 해결 과정을 기록해주세요.
-
-| 문제 상황 | 원인 분석 | 해결 방법 | 학습 내용 |
-| --------- | --------- | --------- | --------- |
-|           |           |           |           |
-|           |           |           |           |
-
----
-
-## ▶ 실행 방법
-
-> 프로젝트 실행을 위한 명령어를 작성해주세요.
-
-**접속 URL**:
-
----
-
-## 📝 추가 설명
-
-> 구현 과정에서 특별히 고민했던 부분이나 추가로 구현하고 싶었던 기능이 있다면 여기에 작성해주세요.
-
----
-
-## 🤖 AI 활용 내역
-
-> 과제 진행 시 AI 도구를 활용했다면, 어떤 AI를 사용했는지와 어떻게 활용했는지 작성해주세요.
-
-- **활용한 AI**:
-- **활용 방법**:
-
----
-
-## 🔗 참고 자료
-
-> 구현 과정에서 참고한 자료가 있다면 여기에 작성해주세요.
+Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
