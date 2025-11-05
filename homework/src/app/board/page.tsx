@@ -1,7 +1,9 @@
+import BoardHeader from "@/features/board/components/BoardHeader";
+
 export default function Board() {
   return (
     <div >
-      Content 영역
+      <BoardHeader />
     </div>
   );
 }

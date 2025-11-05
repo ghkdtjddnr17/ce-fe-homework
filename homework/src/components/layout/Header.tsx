@@ -1,4 +1,4 @@
-import { Settings } from "lucide-react"; // 아이콘 라이브러리
+import HeaderDropdown from "@/components/common/dropdowns/HeaderDropdown";
 
 export default function Header() {
   return (
@@ -13,17 +13,8 @@ export default function Header() {
       <h1 className="text-[18px] font-semibold tracking-tight text-[#191919] select-none">
         Kakao Enterprise <span className="font-normal text-[#737A87]">Dashboard</span>
       </h1>
-      <button
-        aria-label="설정"
-        className="
-          p-2 rounded-md
-          text-[#737A87]
-          hover:text-[#191919] hover:bg-[#F7F8FA]
-          transition-all duration-150
-        "
-      >
-        <Settings size={20} strokeWidth={1.8} />
-      </button>
+
+      <HeaderDropdown />
     </header>
   );
 }

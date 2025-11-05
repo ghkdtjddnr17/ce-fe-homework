@@ -17,10 +17,21 @@
 
   --space-header: 4rem;
   --space-sidebar: 14rem;
+
+
+  --color-gray-25: #f9fafb;
+  --color-gray-50: #f8f9fb;
+  --color-gray-75: #f2f4f7;
+  --color-gray-950: #0f1115;
+
+  --color-brand-yellow: #fee500;
+  --color-brand-black: #191919;
 }
 
 @layer base {
-  html, body {
+
+  html,
+  body {
     @apply font-[--font-sans] bg-[--color-bg] text-[--color-text];
   }
 }
