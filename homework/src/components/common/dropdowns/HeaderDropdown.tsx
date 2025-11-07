@@ -21,12 +21,12 @@ const HeaderDropdown = () => {
                         <button
                             onClick={() => setViewMode(mode)}
                             className={`flex items-center justify-between w-full px-3 py-2 rounded-md text-sm transition-colors ${viewMode === mode
-                                ? "bg-[--color-gray-50] text-[--color-brand-black] font-medium"
+                                ? "bg-gray-50 text-brand-black font-medium"
                                 : "text-gray-600 hover:bg-gray-50"
                                 }`}
                         >
                             {`${mode === 'list' ? '리스트 보기' : '카드 보기'}`}
-                            {viewMode === mode && <Check className="w-4 h-4 text-[--color-brand-yellow]" />}
+                            {viewMode === mode && <Check className="w-4 h-4 text-brand-yellow" />}
                         </button>
                     </div>
                 ))}

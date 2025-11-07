@@ -29,9 +29,12 @@
 }
 
 @layer base {
-
   html,
   body {
-    @apply font-[--font-sans] bg-[--color-bg] text-[--color-text];
+    @apply font-sans bg-bg text-text;
+  }
+
+  button{
+    cursor: pointer;
   }
 }

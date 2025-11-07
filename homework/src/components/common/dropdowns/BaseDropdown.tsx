@@ -17,7 +17,6 @@ export default function BaseDropdown({
     width = "12rem",
 }: BaseDropdownProps) {
     const ref = useRef<HTMLDivElement>(null);
-
     useEffect(() => {
         function handleClickOutside(event: MouseEvent) {
             if (ref.current && !ref.current.contains(event.target as Node)) {

@@ -24,7 +24,7 @@ export default function Home() {
 
   return (
     <div className="">
-      <main className="flex-1 h-full bg-[--color-gray-25] px-8 py-6 overflow-y-auto">
+      <main className="flex-1 h-full bg-gray-25 px-8 py-6 overflow-y-auto">
         <div className="grid gap-8 sm:grid-cols-1 md:grid-cols-2 lg:grid-cols-2">
           {sorrtedImages.map((img) => (
             <div

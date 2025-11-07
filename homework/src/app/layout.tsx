@@ -1,6 +1,9 @@
 import type { Metadata } from "next";
 import { Header, Sidebar } from "@/components/layout/index"
 import "./globals.css";
+import Providers from "./providers";
+import DropdownLayer from "@/components/common/dropdowns/DropdownLayer";
+import ModalLayer from "@/components/common/modals/ModalLayer";
 
 
 export const metadata: Metadata = {
@@ -15,16 +18,20 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="ko">
-      <body className="flex flex-col h-screen bg-[#F7F8FA] text-[#191919]">
-        <Header />
-        <div className="flex flex-1 overflow-hidden">
-          <Sidebar />
-          <main className="flex-1 overflow-y-auto bg-[#F7F8FA] px-10 py-8">
-            <div className="mx-auto h-full">
-              {children}
-            </div>
-          </main>
-        </div>
+      <body className="flex flex-col h-screen bg-bg text-text">
+        <Providers>
+          <Header />
+          <div className="flex flex-1 overflow-hidden">
+            <Sidebar />
+            <main className="flex-1 overflow-y-auto bg-bg px-10 py-8">
+              <div className="mx-auto h-full">
+                {children}
+                <DropdownLayer />
+                <ModalLayer />
+              </div>
+            </main>
+          </div>
+        </Providers>
       </body>
     </html>
   );
